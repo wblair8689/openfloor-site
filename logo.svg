@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#2f6fde"/>
+      <stop offset="1" stop-color="#7a5af8"/>
+    </linearGradient>
+  </defs>
+  <rect x="16" y="16" width="480" height="480" rx="112" fill="url(#g)"/>
+  <!-- a floor plan: three walls and an open doorway, with the door swing -->
+  <path d="M300 136 H376 V376 H136 V136 H212" fill="none" stroke="#fff" stroke-width="36" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M212 136 A88 88 0 0 0 300 224" fill="none" stroke="#fff" stroke-opacity=".55" stroke-width="14" stroke-linecap="round" stroke-dasharray="2 26"/>
+  <path d="M300 136 V224" fill="none" stroke="#fff" stroke-width="20" stroke-linecap="round"/>
+</svg>

@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Open Floor Software — small, honest Mac utilities</title>
+<meta name="description" content="Open Floor Software makes Mac utilities that give your Mac room to breathe: Reclaim frees disk space, Headroom watches memory and CPU, Airwave fixes your Wi-Fi. Pay what you want from $5, no subscriptions.">
+<link rel="canonical" href="https://openfloorsoftware.com/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Open Floor Software">
+<meta property="og:title" content="Open Floor Software — small, honest Mac utilities">
+<meta property="og:description" content="Reclaim frees disk space, Headroom watches memory and CPU, Airwave fixes your Wi-Fi. Pay what you want from $5, no subscriptions.">
+<meta property="og:url" content="https://openfloorsoftware.com/">
+<meta property="og:image" content="https://openfloorsoftware.com/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://openfloorsoftware.com/og-image.png">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"Open Floor Software","url":"https://openfloorsoftware.com/","logo":"https://openfloorsoftware.com/logo.png","email":"support@openfloorsoftware.com"}</script>
+<link rel="icon" type="image/png" href="favicon.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<style>
+  :root{--bg:#fff;--surface:#f5f6f8;--text:#1d1f23;--muted:#5c6370;--border:#e3e5e9;--accent:#2f6fde;--accent2:#7a5af8;--glow:rgba(47,111,222,.14);--bar:rgba(255,255,255,.8)}
+  @media (prefers-color-scheme:dark){:root{--bg:#101114;--surface:#1b1d22;--text:#eceef1;--muted:#a2a8b3;--border:#2c2f36;--accent:#5b92f0;--accent2:#9b84ff;--glow:rgba(91,146,240,.18);--bar:rgba(16,17,20,.8)}}
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth;scroll-padding-top:70px}
+  body{margin:0;background:var(--bg);color:var(--text);font:17px/1.6 -apple-system,BlinkMacSystemFont,"SF Pro Text","Helvetica Neue",Arial,sans-serif}
+  a{color:var(--accent)}
+  .wrap{max-width:1040px;margin:0 auto;padding:0 20px}
+  .narrow{max-width:760px}
+  .topbar{position:sticky;top:0;z-index:10;background:var(--bar);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid var(--border)}
+  .topbar .wrap{display:flex;align-items:center;justify-content:space-between;height:56px}
+  .brand{display:flex;align-items:center;gap:10px;font-weight:650;color:var(--text);text-decoration:none}
+  .brand img{width:28px;height:28px}
+  .topbar nav a{color:var(--muted);text-decoration:none;font-size:15px;margin-left:20px}
+  .topbar nav a:hover{color:var(--text)}
+  .btn{display:inline-block;background:linear-gradient(135deg,var(--accent),var(--accent2));color:#fff;text-decoration:none;font-weight:600;padding:11px 22px;border-radius:11px;box-shadow:0 6px 20px var(--glow);transition:transform .15s;font-size:16px}
+  .btn:hover{transform:translateY(-1px)}
+  .ghost{display:inline-block;color:var(--text);text-decoration:none;font-weight:600;padding:10px 20px;border-radius:11px;border:1px solid var(--border);font-size:16px}
+  .ghost:hover{background:var(--surface)}
+  .hero{text-align:center;padding:76px 0 40px;background:radial-gradient(ellipse 70% 60% at 50% 0%,var(--glow),transparent)}
+  .hero img.logo{width:96px;height:96px;filter:drop-shadow(0 10px 24px rgba(0,0,0,.22))}
+  h1{font-size:54px;line-height:1.06;margin:20px auto 14px;letter-spacing:-.03em;max-width:780px}
+  h1 em{font-style:normal;background:linear-gradient(135deg,var(--accent),var(--accent2));-webkit-background-clip:text;background-clip:text;color:transparent}
+  .tagline{font-size:21px;color:var(--muted);margin:0 auto;max-width:620px}
+  section{padding:48px 0}
+  h2{font-size:34px;line-height:1.15;margin:0 0 12px;letter-spacing:-.02em}
+  .center{text-align:center}
+  .lead{font-size:19px;color:var(--muted);max-width:640px;margin:0 auto}
+  .apps{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:8px}
+  .app{background:var(--surface);border:1px solid var(--border);border-radius:20px;padding:28px 24px 24px;display:flex;flex-direction:column}
+  .app img{width:72px;height:72px;filter:drop-shadow(0 6px 14px rgba(0,0,0,.18))}
+  .app img.pad{width:92px;height:92px;margin:-10px}
+  .app h3{font-size:24px;margin:14px 0 2px;letter-spacing:-.01em}
+  .app .kind{font-size:13px;font-weight:600;letter-spacing:.04em;text-transform:uppercase;color:var(--accent);margin:0 0 10px}
+  .app p.desc{color:var(--muted);font-size:16px;margin:0 0 18px;flex:1}
+  .app .row{display:flex;gap:10px;flex-wrap:wrap}
+  .app .price{font-size:14px;color:var(--muted);margin:14px 0 0}
+  .promise{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:28px}
+  .promise div{text-align:center;font-size:15px;color:var(--muted);padding:6px 10px}
+  .promise b{display:block;color:var(--text);font-size:16px;margin-bottom:2px}
+  .guides{columns:2;column-gap:36px;padding:0;margin:24px 0 0;list-style:none}
+  .guides li{break-inside:avoid;padding:9px 0;border-bottom:1px solid var(--border)}
+  .guides a{text-decoration:none}
+  .guides span{display:block;font-size:13px;color:var(--muted)}
+  .about p{color:var(--muted);font-size:18px}
+  footer{padding:32px 0 48px;text-align:center;font-size:14px;color:var(--muted);border-top:1px solid var(--border)}
+  @media(max-width:860px){.apps{grid-template-columns:1fr}.promise{grid-template-columns:1fr 1fr}}
+  @media(max-width:600px){h1{font-size:38px}.tagline{font-size:18px}h2{font-size:28px}.guides{columns:1}.topbar nav a:not(:first-child){display:none}}
+</style>
+<script src="https://web-75408198190.us-east4.run.app/t.js" defer></script>
+</head>
+<body>
+<div class="topbar"><div class="wrap">
+  <a class="brand" href="/"><img src="logo.png" alt="">Open Floor Software</a>
+  <nav><a href="#apps">Apps</a><a href="#guides">Guides</a><a href="#about">About</a><a href="#support">Support</a></nav>
+</div></div>
+
+<header class="hero"><div class="wrap">
+  <img class="logo" src="logo.png" alt="Open Floor Software logo">
+  <h1>Give your Mac <em>room to breathe.</em></h1>
+  <p class="tagline">Small, honest Mac utilities for the three things that make a Mac feel cramped: a full disk, too little memory and bad Wi-Fi.</p>
+</div></header>
+
+<section id="apps" style="padding-top:16px"><div class="wrap">
+  <div class="apps">
+    <div class="app">
+      <img src="apps/reclaim.png" alt="Reclaim app icon">
+      <h3>Reclaim</h3>
+      <p class="kind">Disk space</p>
+      <p class="desc">Find out where your storage actually went. Reclaim shows what's filling your disk and clears caches, old installers, large files and unused apps safely, with an on-device assistant that explains anything you don't recognize.</p>
+      <div class="row"><a class="btn" href="https://reclaimdiskspace.com/">Learn more</a><a class="ghost" href="https://buy.stripe.com/5kQ5kC1Oa34VeZZdZm0kE00">Buy</a></div>
+    </div>
+    <div class="app">
+      <img class="pad" src="apps/headroom.png" alt="Headroom app icon">
+      <h3>Headroom</h3>
+      <p class="kind">Memory &amp; CPU</p>
+      <p class="desc">Know what's slowing your Mac before it does. Headroom shows which apps are eating memory and CPU, lets you quit or restart them in one click, and warns you before your Mac starts to crawl.</p>
+      <div class="row"><a class="btn" href="https://reclaimdiskspace.com/headroom/">Learn more</a><a class="ghost" href="https://buy.stripe.com/28E28q9gCfRHeZZ4oM0kE01">Buy</a></div>
+    </div>
+    <div class="app">
+      <img class="pad" src="apps/airwave.png" alt="Airwave app icon">
+      <h3>Airwave</h3>
+      <p class="kind">Wi-Fi</p>
+      <p class="desc">Faster Wi-Fi without the guesswork. Airwave checks your home Wi-Fi from your Mac, finds what's slowing it down, and tells you exactly what to change, from the best router channel to slow DNS.</p>
+      <div class="row"><a class="btn" href="https://reclaimdiskspace.com/airwave/">Learn more</a><a class="ghost" href="https://buy.stripe.com/00wbJ00K6axncRR3kI0kE02">Buy</a></div>
+    </div>
+  </div>
+  <p class="center small" style="color:var(--muted);font-size:15px;margin-top:22px">Each app: pay what you want from $5 · one-time purchase · free updates · macOS 15 or later · Apple silicon and Intel</p>
+
+  <div class="promise">
+    <div><b>Runs on your Mac</b>No accounts, no uploads</div>
+    <div><b>No subscriptions</b>Pay once, keep every update</div>
+    <div><b>You choose the price</b>From $5, suggested $8</div>
+    <div><b>30-day refund</b>No questions asked</div>
+  </div>
+</div></section>
+
+<section id="guides" style="border-top:1px solid var(--border)"><div class="wrap narrow">
+  <div class="center"><h2>Free Mac guides</h2><p class="lead">Plain-English answers to the questions people search when their Mac feels full or slow. You don't need our apps to use them.</p></div>
+  <ul class="guides">
+    <li><a href="https://reclaimdiskspace.com/guides/what-is-system-data-on-mac/">What is System Data on a Mac?</a><span>Disk space</span></li>
+    <li><a href="https://reclaimdiskspace.com/guides/free-up-space-on-mac/">How to free up space on a Mac</a><span>Disk space</span></li>
+    <li><a href="https://reclaimdiskspace.com/guides/clear-cache-on-mac/">How to clear cache on a Mac</a><span>Disk space</span></li>
+    <li><a href="https://reclaimdiskspace.com/guides/delete-xcode-derived-data/">How to delete Xcode DerivedData</a><span>Disk space</span></li>
+    <li><a href="https://reclaimdiskspace.com/guides/what-is-using-memory-on-mac/">How to see what's using memory on your Mac</a><span>Memory &amp; CPU</span></li>
+    <li><a href="https://reclaimdiskspace.com/guides/memory-pressure-on-mac/">What memory pressure means on a Mac</a><span>Memory &amp; CPU</span></li>
+    <li><a href="https://reclaimdiskspace.com/guides/kernel-task-high-cpu-mac/">Why is kernel_task using so much CPU?</a><span>Memory &amp; CPU</span></li>
+    <li><a href="https://reclaimdiskspace.com/guides/best-wifi-channel/">What's the best Wi-Fi channel?</a><span>Wi-Fi</span></li>
+  </ul>
+</div></section>
+
+<section id="about" class="about" style="border-top:1px solid var(--border)"><div class="wrap narrow">
+  <h2>About Open Floor</h2>
+  <p>Open Floor Software makes focused utilities for the Mac. Each app does one job, explains what it finds in plain English, and asks before it changes anything.</p>
+  <p>Our apps run entirely on your Mac. They don't need an account and don't send your files or activity anywhere. You pay once, at a price you choose, and every update after that is free.</p>
+</div></section>
+
+<section id="support" style="border-top:1px solid var(--border)"><div class="wrap narrow">
+  <h2>Support</h2>
+  <p style="color:var(--muted);font-size:18px">Questions, problems or refund requests for any of our apps: <a href="mailto:support@openfloorsoftware.com">support@openfloorsoftware.com</a>. We usually reply within two business days. If an app doesn't work for you, email us within 30 days of purchase for a full refund.</p>
+  <p style="color:var(--muted);font-size:15px">Privacy: this site uses our own visit counter, which sets no cookies and never stores your IP address. Payments are handled by Stripe under <a href="https://stripe.com/privacy">Stripe's privacy policy</a>.</p>
+</div></section>
+
+<footer><div class="wrap"><a href="https://reclaimdiskspace.com/">Reclaim</a> · <a href="https://reclaimdiskspace.com/headroom/">Headroom</a> · <a href="https://reclaimdiskspace.com/airwave/">Airwave</a> · <a href="https://reclaimdiskspace.com/guides/">Mac guides</a><br>© 2026 Open Floor Software · Made for the Mac</div></footer>
+</body>
+</html>
