@@ -64,8 +64,15 @@
   .guides a{text-decoration:none}
   .guides span{display:block;font-size:13px;color:var(--muted)}
   .about p{color:var(--muted);font-size:18px}
+  .free{display:flex;gap:28px;align-items:flex-start;background:var(--surface);border:1px solid var(--border);border-radius:20px;padding:28px}
+  .free img{width:88px;height:88px;flex:none;filter:drop-shadow(0 6px 14px rgba(0,0,0,.18))}
+  .free h3{font-size:24px;margin:0 0 2px;letter-spacing:-.01em}
+  .free .kind{font-size:13px;font-weight:600;letter-spacing:.04em;text-transform:uppercase;color:var(--accent);margin:0 0 10px}
+  .free p{color:var(--muted);font-size:16px;margin:0 0 12px}
+  .free ul{color:var(--muted);font-size:16px;margin:0 0 18px;padding-left:20px}
+  .free .note{font-size:14px;margin:14px 0 0}
   footer{padding:32px 0 48px;text-align:center;font-size:14px;color:var(--muted);border-top:1px solid var(--border)}
-  @media(max-width:860px){.apps{grid-template-columns:1fr}.promise{grid-template-columns:1fr 1fr}}
+  @media(max-width:860px){.apps{grid-template-columns:1fr}.promise{grid-template-columns:1fr 1fr}.free{flex-direction:column}}
   @media(max-width:600px){h1{font-size:38px}.tagline{font-size:18px}h2{font-size:28px}.guides{columns:1}.topbar nav a:not(:first-child){display:none}}
 </style>
 <script src="https://web-75408198190.us-east4.run.app/t.js" defer></script>
@@ -73,7 +80,7 @@
 <body>
 <div class="topbar"><div class="wrap">
   <a class="brand" href="/"><img src="logo.png" alt="">Open Floor Software</a>
-  <nav><a href="#apps">Apps</a><a href="#guides">Guides</a><a href="#about">About</a><a href="#support">Support</a></nav>
+  <nav><a href="#apps">Apps</a><a href="#free">Free</a><a href="#guides">Guides</a><a href="#about">About</a><a href="#support">Support</a></nav>
 </div></div>
 
 <header class="hero"><div class="wrap">
@@ -116,6 +123,27 @@
   </div>
 </div></section>
 
+<section id="free" style="border-top:1px solid var(--border)"><div class="wrap narrow">
+  <div class="center"><h2>Free for low vision</h2><p class="lead" style="margin-bottom:28px">Made for people with low vision who use Apple Mail. Free for anyone it helps.</p></div>
+  <div class="free">
+    <img src="apps/morningmail.png" alt="Morning Mail app icon">
+    <div>
+      <h3>Morning Mail</h3>
+      <p class="kind">Email, read aloud</p>
+      <p>A calmer way to get through your email if your sight makes Apple Mail hard to read. Morning Mail picks the five unread emails that matter most and reads them to you.</p>
+      <ul>
+        <li>Press Play to hear each email's sender and subject, then say "read" or "next"</li>
+        <li>Opening an email shows only what the sender wrote, in large text, and starts reading it aloud. Ads, footers and legal small print are left out</li>
+        <li>Tells you whether the sender is in your contacts, so junk is easier to spot</li>
+        <li>Thumbs up or down teaches it which mail you care about</li>
+        <li>Works with VoiceOver, and reads with your Mac's own Spoken Content voice</li>
+      </ul>
+      <div class="row"><a class="btn" href="https://github.com/wblair8689/openfloor-site/releases/download/morningmail-v1.0/MorningMail-1.0.dmg">Download free</a></div>
+      <p class="note">Free · macOS 26 or later · works with Apple Mail · summaries need an Apple silicon Mac with Apple Intelligence turned on. Your email is read and summarized on your Mac. Nothing is sent anywhere unless you turn on the optional Claude summaries.</p>
+    </div>
+  </div>
+</div></section>
+
 <section id="guides" style="border-top:1px solid var(--border)"><div class="wrap narrow">
   <div class="center"><h2>Free Mac guides</h2><p class="lead">Plain-English answers to the questions people search when their Mac feels full or slow. You don't need our apps to use them.</p></div>
   <ul class="guides">
@@ -142,6 +170,6 @@
   <p style="color:var(--muted);font-size:15px">Privacy: this site uses our own visit counter, which sets no cookies and never stores your IP address. Payments are handled by Stripe under <a href="https://stripe.com/privacy">Stripe's privacy policy</a>.</p>
 </div></section>
 
-<footer><div class="wrap"><a href="https://reclaimdiskspace.com/">Reclaim</a> · <a href="https://reclaimdiskspace.com/headroom/">Headroom</a> · <a href="https://reclaimdiskspace.com/airwave/">Airwave</a> · <a href="https://reclaimdiskspace.com/guides/">Mac guides</a><br>© 2026 Open Floor Software · Made for the Mac</div></footer>
+<footer><div class="wrap"><a href="https://reclaimdiskspace.com/">Reclaim</a> · <a href="https://reclaimdiskspace.com/headroom/">Headroom</a> · <a href="https://reclaimdiskspace.com/airwave/">Airwave</a> · <a href="#free">Morning Mail</a> · <a href="https://reclaimdiskspace.com/guides/">Mac guides</a><br>© 2026 Open Floor Software · Made for the Mac</div></footer>
 </body>
 </html>
